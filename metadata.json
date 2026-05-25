@@ -1,0 +1,6 @@
+{
+  "name": "FamilyBudget",
+  "description": "A multi-user household finance tracker for Indian families with PIN protection, budget dashboards, goals, charts, and an admin control panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
